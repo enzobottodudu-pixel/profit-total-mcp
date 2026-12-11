@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Ferramentas suas, fora do repositório (ver README → "Extensões locais")
+extras_locais.py
+
+# Dados exportados do Profit (podem ter informações da sua conta)
+dados/
+*.csv
+*.csv.gz
+
+# Imagens de teste
+*.png
+!docs/*.png

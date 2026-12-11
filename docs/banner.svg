@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="profit-total: o Claude usa o Profit Pro em segundo plano">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#13203a"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#22d3ee" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grade" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".04"/>
+    </pattern>
+    <style>
+      .t  { font-family: "Segoe UI", Inter, Helvetica, Arial, sans-serif; }
+      .vela { transform-box: fill-box; transform-origin: 50% 100%; animation: cresce 6s ease-out infinite; }
+      @keyframes cresce { 0% { transform: scaleY(0); opacity: 0 } 12% { transform: scaleY(1); opacity: 1 } 88% { opacity: 1 } 100% { opacity: 0 } }
+      .pulso { transform-box: fill-box; transform-origin: center; animation: pulso 2s ease-out infinite; }
+      @keyframes pulso { 0% { transform: scale(.6); opacity: .9 } 100% { transform: scale(2.6); opacity: 0 } }
+      .varre { animation: varre 4s linear infinite; }
+      @keyframes varre { from { transform: translateX(-260px) } to { transform: translateX(560px) } }
+      .cursor { animation: pisca 1.1s steps(1) infinite; }
+      @keyframes pisca { 50% { opacity: 0 } }
+      @media (prefers-reduced-motion: reduce) { .vela, .pulso, .varre, .cursor { animation: none } }
+    </style>
+  </defs>
+
+  <rect width="1200" height="300" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="22" fill="url(#grade)"/>
+
+  <!-- texto -->
+  <g class="t">
+    <text x="64" y="118" font-size="64" font-weight="700" fill="#f8fafc">profit<tspan fill="#22d3ee">-</tspan>total</text>
+    <text x="66" y="162" font-size="24" fill="#cbd5e1">O Claude usa o Profit Pro em segundo plano.</text>
+    <text x="66" y="194" font-size="24" fill="#cbd5e1">Sem mouse, sem a sua tela, sem mandar ordem.<tspan class="cursor" fill="#22d3ee">▍</tspan></text>
+
+    <g font-size="15" font-weight="600">
+      <rect x="66" y="222" width="70" height="30" rx="15" fill="#22d3ee" fill-opacity=".14" stroke="#22d3ee" stroke-opacity=".5"/>
+      <text x="101" y="242" text-anchor="middle" fill="#67e8f9">MCP</text>
+      <rect x="146" y="222" width="86" height="30" rx="15" fill="#a78bfa" fill-opacity=".14" stroke="#a78bfa" stroke-opacity=".5"/>
+      <text x="189" y="242" text-anchor="middle" fill="#c4b5fd">Python</text>
+      <rect x="242" y="222" width="100" height="30" rx="15" fill="#34d399" fill-opacity=".14" stroke="#34d399" stroke-opacity=".5"/>
+      <text x="292" y="242" text-anchor="middle" fill="#6ee7b7">Windows</text>
+      <rect x="352" y="222" width="70" height="30" rx="15" fill="#fbbf24" fill-opacity=".14" stroke="#fbbf24" stroke-opacity=".5"/>
+      <text x="387" y="242" text-anchor="middle" fill="#fcd34d">NTSL</text>
+      <rect x="432" y="222" width="134" height="30" rx="15" fill="#f87171" fill-opacity=".12" stroke="#f87171" stroke-opacity=".45"/>
+      <text x="499" y="242" text-anchor="middle" fill="#fca5a5">não oficial</text>
+    </g>
+  </g>
+
+  <!-- janela "Editor de Estratégias" estilizada -->
+  <g transform="translate(700 46)">
+    <rect width="440" height="210" rx="14" fill="#0f172a" stroke="#334155"/>
+    <rect width="440" height="32" rx="14" fill="#1e293b"/>
+    <rect y="18" width="440" height="14" fill="#1e293b"/>
+    <circle cx="20" cy="16" r="5" fill="#f87171"/><circle cx="38" cy="16" r="5" fill="#fbbf24"/><circle cx="56" cy="16" r="5" fill="#34d399"/>
+    <text class="t" x="76" y="21" font-size="13" fill="#94a3b8">Editor de Estratégias · backtest</text>
+
+    <!-- velas -->
+    <g transform="translate(26 52)">
+      <line x1="0" y1="140" x2="390" y2="140" stroke="#334155"/>
+      <g class="vela" style="animation-delay:.0s"><line x1="12" y1="72" x2="12" y2="128" stroke="#34d399" stroke-width="2"/><rect x="5" y="86" width="14" height="30" rx="2" fill="#34d399"/></g>
+      <g class="vela" style="animation-delay:.25s"><line x1="40" y1="64" x2="40" y2="118" stroke="#34d399" stroke-width="2"/><rect x="33" y="72" width="14" height="36" rx="2" fill="#34d399"/></g>
+      <g class="vela" style="animation-delay:.5s"><line x1="68" y1="70" x2="68" y2="112" stroke="#f87171" stroke-width="2"/><rect x="61" y="76" width="14" height="24" rx="2" fill="#f87171"/></g>
+      <g class="vela" style="animation-delay:.75s"><line x1="96" y1="48" x2="96" y2="104" stroke="#34d399" stroke-width="2"/><rect x="89" y="56" width="14" height="38" rx="2" fill="#34d399"/></g>
+      <g class="vela" style="animation-delay:1.0s"><line x1="124" y1="36" x2="124" y2="84" stroke="#34d399" stroke-width="2"/><rect x="117" y="42" width="14" height="30" rx="2" fill="#34d399"/></g>
+      <g class="vela" style="animation-delay:1.25s"><line x1="152" y1="40" x2="152" y2="92" stroke="#f87171" stroke-width="2"/><rect x="145" y="46" width="14" height="34" rx="2" fill="#f87171"/></g>
+      <g class="vela" style="animation-delay:1.5s"><line x1="180" y1="58" x2="180" y2="104" stroke="#f87171" stroke-width="2"/><rect x="173" y="64" width="14" height="28" rx="2" fill="#f87171"/></g>
+      <g class="vela" style="animation-delay:1.75s"><line x1="208" y1="44" x2="208" y2="96" stroke="#34d399" stroke-width="2"/><rect x="201" y="52" width="14" height="34" rx="2" fill="#34d399"/></g>
+      <g class="vela" style="animation-delay:2.0s"><line x1="236" y1="24" x2="236" y2="74" stroke="#34d399" stroke-width="2"/><rect x="229" y="30" width="14" height="36" rx="2" fill="#34d399"/></g>
+      <g class="vela" style="animation-delay:2.25s"><line x1="264" y1="12" x2="264" y2="58" stroke="#34d399" stroke-width="2"/><rect x="257" y="18" width="14" height="30" rx="2" fill="#34d399"/></g>
+      <g class="vela" style="animation-delay:2.5s"><line x1="292" y1="16" x2="292" y2="66" stroke="#f87171" stroke-width="2"/><rect x="285" y="22" width="14" height="32" rx="2" fill="#f87171"/></g>
+      <g class="vela" style="animation-delay:2.75s"><line x1="320" y1="4" x2="320" y2="52" stroke="#34d399" stroke-width="2"/><rect x="313" y="10" width="14" height="32" rx="2" fill="#34d399"/></g>
+      <g class="vela" style="animation-delay:3.0s"><line x1="348" y1="0" x2="348" y2="40" stroke="#34d399" stroke-width="2"/><rect x="341" y="4" width="14" height="26" rx="2" fill="#34d399"/></g>
+      <!-- linha de leitura -->
+      <rect class="varre" x="0" y="-6" width="120" height="152" fill="url(#glow)" opacity=".35"/>
+    </g>
+  </g>
+
+  <!-- selo "segundo plano" -->
+  <g transform="translate(1104 44)">
+    <circle class="pulso" r="7" fill="#22d3ee"/>
+    <circle r="6" fill="#22d3ee"/>
+  </g>
+  <text class="t" x="1090" y="49" font-size="13" fill="#67e8f9" text-anchor="end">segundo plano</text>
+</svg>

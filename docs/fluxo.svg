@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 470" width="1200" height="470" role="img" aria-label="Fluxo: Claude pede, o MCP profit-total fala com o Profit Pro por mensagens do Windows, e a sua tela continua livre">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#101a30"/>
+    </linearGradient>
+    <marker id="seta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#475569"/>
+    </marker>
+    <style>
+      .t { font-family: "Segoe UI", Inter, Helvetica, Arial, sans-serif; }
+      .card { fill: #0f172a; stroke: #334155; }
+      .ida   { animation: ida 3.2s cubic-bezier(.45,.05,.55,.95) infinite; }
+      .volta { animation: volta 3.2s cubic-bezier(.45,.05,.55,.95) infinite; }
+      @keyframes ida   { 0% { transform: translateX(0); opacity: 0 } 8% { opacity: 1 } 85% { opacity: 1 } 100% { transform: translateX(88px); opacity: 0 } }
+      @keyframes volta { 0% { transform: translateX(0); opacity: 0 } 8% { opacity: 1 } 85% { opacity: 1 } 100% { transform: translateX(-88px); opacity: 0 } }
+      .d1 { animation-delay: 0s } .d2 { animation-delay: 1.6s } .d3 { animation-delay: .8s } .d4 { animation-delay: 2.4s }
+      .play { transform-box: fill-box; transform-origin: center; animation: play 3.2s ease-in-out infinite; }
+      @keyframes play { 0%, 40%, 100% { transform: scale(1) } 48% { transform: scale(1.25) } 56% { transform: scale(1) } }
+      .linha { animation: digita 3.2s steps(1) infinite; }
+      @keyframes digita { 0% { opacity: .15 } 30% { opacity: 1 } }
+      .log { animation: log 3.2s ease-out infinite; opacity: 0 }
+      @keyframes log { 0%, 55% { opacity: 0; transform: translateY(4px) } 65%, 95% { opacity: 1; transform: translateY(0) } 100% { opacity: 0 } }
+      .ok { animation: ok 2.4s ease-in-out infinite; }
+      @keyframes ok { 0%, 100% { opacity: .55 } 50% { opacity: 1 } }
+      @media (prefers-reduced-motion: reduce) { .ida, .volta, .play, .linha, .log, .ok { animation: none; opacity: 1 } }
+    </style>
+  </defs>
+
+  <rect width="1200" height="470" rx="22" fill="url(#bg)"/>
+  <text class="t" x="40" y="48" font-size="20" font-weight="700" fill="#e2e8f0">Como funciona</text>
+  <text class="t" x="40" y="74" font-size="15" fill="#94a3b8">Tudo por mensagens do Windows direto nos controles do Profit. A janela pode ficar atrás das outras.</text>
+
+  <!-- 1. Claude -->
+  <g transform="translate(40 104)">
+    <rect class="card" width="300" height="210" rx="16"/>
+    <circle cx="34" cy="34" r="16" fill="#d97757" fill-opacity=".18" stroke="#d97757"/>
+    <path d="M27 31h14M27 37h9" stroke="#f0a58a" stroke-width="2.4" stroke-linecap="round"/>
+    <text class="t" x="60" y="40" font-size="20" font-weight="700" fill="#f8fafc">Claude</text>
+    <rect x="20" y="66" width="260" height="58" rx="12" fill="#1e293b"/>
+    <text class="t" x="34" y="91" font-size="14" fill="#cbd5e1">“cola a minha estratégia e</text>
+    <text class="t" x="34" y="111" font-size="14" fill="#cbd5e1">roda o backtest no WINFUT”</text>
+    <rect x="60" y="136" width="220" height="56" rx="12" fill="#d97757" fill-opacity=".14" stroke="#d97757" stroke-opacity=".4"/>
+    <text class="t log" x="74" y="160" font-size="13.5" fill="#fbd0c0">✓ código compilado</text>
+    <text class="t log" x="74" y="180" font-size="13.5" fill="#fbd0c0" style="animation-delay:.15s">backtest rodou · console lido</text>
+  </g>
+
+  <!-- setas 1 <-> 2 -->
+  <g class="t" font-size="12" text-anchor="middle" fill="#94a3b8">
+    <text x="395" y="166">chamada</text>
+    <text x="395" y="266">resposta</text>
+  </g>
+  <line x1="346" y1="178" x2="444" y2="178" stroke="#475569" stroke-width="2" marker-end="url(#seta)"/>
+  <line x1="444" y1="244" x2="346" y2="244" stroke="#475569" stroke-width="2" marker-end="url(#seta)"/>
+  <circle class="ida d1" cx="350" cy="178" r="5.5" fill="#d97757"/>
+  <circle class="volta d2" cx="440" cy="244" r="5.5" fill="#22d3ee"/>
+
+  <!-- 2. MCP -->
+  <g transform="translate(450 104)">
+    <rect class="card" width="300" height="210" rx="16" stroke="#22d3ee" stroke-opacity=".55"/>
+    <text class="t" x="22" y="40" font-size="20" font-weight="700" fill="#f8fafc">MCP <tspan fill="#22d3ee">profit-total</tspan></text>
+    <text class="t" x="22" y="62" font-size="13" fill="#94a3b8">servidor Python no seu PC</text>
+    <g class="t" font-size="13" font-weight="600">
+      <rect x="22" y="80" width="118" height="30" rx="8" fill="#1e293b"/><text x="81" y="100" text-anchor="middle" fill="#67e8f9">PostMessage</text>
+      <rect x="152" y="80" width="126" height="30" rx="8" fill="#1e293b"/><text x="215" y="100" text-anchor="middle" fill="#c4b5fd">MSAA (botões)</text>
+      <rect x="22" y="120" width="118" height="30" rx="8" fill="#1e293b"/><text x="81" y="140" text-anchor="middle" fill="#6ee7b7">PrintWindow</text>
+      <rect x="152" y="120" width="126" height="30" rx="8" fill="#1e293b"/><text x="215" y="140" text-anchor="middle" fill="#fcd34d">OCR do Windows</text>
+    </g>
+    <rect x="22" y="162" width="256" height="30" rx="8" fill="#f87171" fill-opacity=".12" stroke="#f87171" stroke-opacity=".45"/>
+    <text class="t" x="150" y="182" font-size="13" font-weight="600" text-anchor="middle" fill="#fca5a5">🔒 travas: sem ordem, sem automação</text>
+  </g>
+
+  <!-- setas 2 <-> 3 -->
+  <g class="t" font-size="12" text-anchor="middle" fill="#94a3b8">
+    <text x="805" y="166">▶ Executar</text>
+    <text x="805" y="266">console</text>
+  </g>
+  <line x1="756" y1="178" x2="854" y2="178" stroke="#475569" stroke-width="2" marker-end="url(#seta)"/>
+  <line x1="854" y1="244" x2="756" y2="244" stroke="#475569" stroke-width="2" marker-end="url(#seta)"/>
+  <circle class="ida d3" cx="760" cy="178" r="5.5" fill="#22d3ee"/>
+  <circle class="volta d4" cx="850" cy="244" r="5.5" fill="#34d399"/>
+
+  <!-- 3. Profit Pro -->
+  <g transform="translate(860 104)">
+    <rect class="card" width="300" height="210" rx="16"/>
+    <text class="t" x="22" y="40" font-size="20" font-weight="700" fill="#f8fafc">Profit Pro</text>
+    <text class="t" x="22" y="62" font-size="13" fill="#94a3b8">Editor de Estratégias (NTSL)</text>
+    <rect x="22" y="76" width="256" height="116" rx="10" fill="#0b1220" stroke="#1e293b"/>
+    <g transform="translate(244 92)"><circle class="play" r="11" fill="#3b82f6"/><path d="M-3 -5L5 0L-3 5z" fill="#fff"/></g>
+    <g class="t" font-size="12.5" font-family="Consolas, 'Cascadia Mono', monospace">
+      <text x="34" y="98" fill="#c084fc">input</text>
+      <text class="linha" x="34" y="118" fill="#cbd5e1">  Periodo(<tspan fill="#f472b6">20</tspan>);</text>
+      <text class="linha" x="34" y="138" fill="#c084fc" style="animation-delay:.2s">begin</text>
+      <text class="linha" x="34" y="158" fill="#cbd5e1" style="animation-delay:.4s">  if Close &gt; Media(…) then</text>
+      <text class="linha" x="34" y="178" fill="#cbd5e1" style="animation-delay:.6s">    ConsoleLog(…);</text>
+    </g>
+  </g>
+
+  <!-- faixa de baixo: a sua tela -->
+  <g transform="translate(40 340)">
+    <rect width="1120" height="96" rx="16" fill="#0f172a" stroke="#1e293b"/>
+    <g transform="translate(26 18)">
+      <rect width="84" height="52" rx="6" fill="#1e293b" stroke="#475569"/>
+      <rect x="6" y="6" width="72" height="40" rx="3" fill="#0b1220"/>
+      <path d="M34 52v8M24 62h36" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+      <path d="M44 18l0 18l5 -5l4 8l3 -1.5l-4 -8l7 0z" fill="#f8fafc"/>
+    </g>
+    <text class="t" x="136" y="42" font-size="18" font-weight="700" fill="#e2e8f0">A sua tela continua sua</text>
+    <text class="t" x="136" y="68" font-size="14.5" fill="#94a3b8">sem mover o mouse, sem digitar no teclado físico, sem trazer o Profit para a frente</text>
+    <g class="ok" transform="translate(1000 30)">
+      <rect width="94" height="36" rx="18" fill="#34d399" fill-opacity=".15" stroke="#34d399" stroke-opacity=".6"/>
+      <text class="t" x="47" y="23" font-size="14" font-weight="700" text-anchor="middle" fill="#6ee7b7">✓ livre</text>
+    </g>
+  </g>
+</svg>

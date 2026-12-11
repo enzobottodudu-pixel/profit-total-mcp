@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="Travas de segurança: o que o MCP pode e o que é recusado no código">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#101a30"/>
+    </linearGradient>
+    <style>
+      .t { font-family: "Segoe UI", Inter, Helvetica, Arial, sans-serif; }
+      .anel { transform-box: fill-box; transform-origin: center; animation: anel 2.6s ease-out infinite; }
+      @keyframes anel { 0% { transform: scale(.85); opacity: .7 } 100% { transform: scale(1.45); opacity: 0 } }
+      .item { animation: entra 7s ease-out infinite; opacity: 0 }
+      @keyframes entra { 0% { opacity: 0; transform: translateX(-8px) } 6%, 92% { opacity: 1; transform: translateX(0) } 100% { opacity: 0 } }
+      .nao { animation: entra2 7s ease-out infinite; opacity: 0 }
+      @keyframes entra2 { 0% { opacity: 0; transform: translateX(8px) } 6%, 92% { opacity: 1; transform: translateX(0) } 100% { opacity: 0 } }
+      .risco { stroke-dasharray: 260; stroke-dashoffset: 260; animation: risca 7s ease-in-out infinite; }
+      @keyframes risca { 0%, 10% { stroke-dashoffset: 260 } 18%, 92% { stroke-dashoffset: 0 } 100% { stroke-dashoffset: 0; opacity: 0 } }
+      .a1 { animation-delay: .2s } .a2 { animation-delay: .5s } .a3 { animation-delay: .8s } .a4 { animation-delay: 1.1s } .a5 { animation-delay: 1.4s }
+      @media (prefers-reduced-motion: reduce) { .anel, .item, .nao, .risco { animation: none; opacity: 1; stroke-dashoffset: 0 } }
+    </style>
+  </defs>
+
+  <rect width="1200" height="400" rx="22" fill="url(#bg)"/>
+  <text class="t" x="40" y="48" font-size="20" font-weight="700" fill="#e2e8f0">Travas de segurança — no código, não só na regra</text>
+  <text class="t" x="40" y="74" font-size="15" fill="#94a3b8">Cada clique, tecla e botão passa por uma checagem antes de chegar ao Profit.</text>
+
+  <!-- coluna liberado -->
+  <g transform="translate(40 104)">
+    <rect width="440" height="262" rx="16" fill="#0f172a" stroke="#34d399" stroke-opacity=".45"/>
+    <text class="t" x="24" y="38" font-size="17" font-weight="700" fill="#6ee7b7">Liberado</text>
+    <g class="t" font-size="15" fill="#e2e8f0">
+      <g class="item a1"><circle cx="34" cy="74" r="11" fill="#34d399" fill-opacity=".2"/><path d="M29 74l4 4l7 -8" stroke="#34d399" stroke-width="2.4" fill="none" stroke-linecap="round"/><text x="56" y="79">Editor de Estratégias: ler, colar, executar, parar</text></g>
+      <g class="item a2"><circle cx="34" cy="114" r="11" fill="#34d399" fill-opacity=".2"/><path d="M29 114l4 4l7 -8" stroke="#34d399" stroke-width="2.4" fill="none" stroke-linecap="round"/><text x="56" y="119">Gráfico do editor (só backtest)</text></g>
+      <g class="item a3"><circle cx="34" cy="154" r="11" fill="#34d399" fill-opacity=".2"/><path d="M29 154l4 4l7 -8" stroke="#34d399" stroke-width="2.4" fill="none" stroke-linecap="round"/><text x="56" y="159">Diálogos: salvar, exportar, mensagens</text></g>
+      <g class="item a4"><circle cx="34" cy="194" r="11" fill="#34d399" fill-opacity=".2"/><path d="M29 194l4 4l7 -8" stroke="#34d399" stroke-width="2.4" fill="none" stroke-linecap="round"/><text x="56" y="199">Barra de menus do topo</text></g>
+      <g class="item a5"><circle cx="34" cy="234" r="11" fill="#34d399" fill-opacity=".2"/><path d="M29 234l4 4l7 -8" stroke="#34d399" stroke-width="2.4" fill="none" stroke-linecap="round"/><text x="56" y="239">Olhar: foto, OCR, console, lista de janelas</text></g>
+    </g>
+  </g>
+
+  <!-- escudo -->
+  <g transform="translate(600 236)">
+    <circle class="anel" r="54" fill="none" stroke="#22d3ee" stroke-width="2"/>
+    <circle class="anel" r="54" fill="none" stroke="#22d3ee" stroke-width="2" style="animation-delay:1.3s"/>
+    <path d="M0 -50L40 -34V2C40 28 22 44 0 54C-22 44 -40 28 -40 2V-34z" fill="#0f172a" stroke="#22d3ee" stroke-width="3"/>
+    <rect x="-13" y="-6" width="26" height="22" rx="4" fill="#22d3ee"/>
+    <path d="M-8 -6v-7a8 8 0 0 1 16 0v7" stroke="#22d3ee" stroke-width="4" fill="none"/>
+    <text class="t" y="88" font-size="13" text-anchor="middle" fill="#67e8f9">checar_alvo()</text>
+  </g>
+
+  <!-- coluna recusado -->
+  <g transform="translate(720 104)">
+    <rect width="440" height="262" rx="16" fill="#0f172a" stroke="#f87171" stroke-opacity=".5"/>
+    <text class="t" x="24" y="38" font-size="17" font-weight="700" fill="#fca5a5">Recusado (PermissionError)</text>
+    <g class="t" font-size="15" fill="#e2e8f0">
+      <g class="nao a1"><circle cx="34" cy="74" r="11" fill="#f87171" fill-opacity=".2"/><path d="M29 69l10 10M39 69l-10 10" stroke="#f87171" stroke-width="2.4" stroke-linecap="round"/><text x="56" y="79">Enviar, cancelar ou zerar ordem</text><line class="risco a1" x1="56" y1="74" x2="300" y2="74" stroke="#f87171" stroke-width="1.6"/></g>
+      <g class="nao a2"><circle cx="34" cy="114" r="11" fill="#f87171" fill-opacity=".2"/><path d="M29 109l10 10M39 109l-10 10" stroke="#f87171" stroke-width="2.4" stroke-linecap="round"/><text x="56" y="119">Boleta, book, Super DOM</text><line class="risco a2" x1="56" y1="114" x2="240" y2="114" stroke="#f87171" stroke-width="1.6"/></g>
+      <g class="nao a3"><circle cx="34" cy="154" r="11" fill="#f87171" fill-opacity=".2"/><path d="M29 149l10 10M39 149l-10 10" stroke="#f87171" stroke-width="2.4" stroke-linecap="round"/><text x="56" y="159">Gráficos de operação (só olhar)</text><line class="risco a3" x1="56" y1="154" x2="290" y2="154" stroke="#f87171" stroke-width="1.6"/></g>
+      <g class="nao a4"><circle cx="34" cy="194" r="11" fill="#f87171" fill-opacity=".2"/><path d="M29 189l10 10M39 189l-10 10" stroke="#f87171" stroke-width="2.4" stroke-linecap="round"/><text x="56" y="199">Ativar, pausar ou parar automação</text><line class="risco a4" x1="56" y1="194" x2="310" y2="194" stroke="#f87171" stroke-width="1.6"/></g>
+      <g class="nao a5"><circle cx="34" cy="234" r="11" fill="#f87171" fill-opacity=".2"/><path d="M29 229l10 10M39 229l-10 10" stroke="#f87171" stroke-width="2.4" stroke-linecap="round"/><text x="56" y="239">Menus de negociação, replay, posição</text><line class="risco a5" x1="56" y1="234" x2="330" y2="234" stroke="#f87171" stroke-width="1.6"/></g>
+    </g>
+  </g>
+</svg>

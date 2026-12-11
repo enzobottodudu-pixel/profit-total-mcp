@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "profit-total": {
+      "command": "python",
+      "args": ["C:\\caminho\\para\\profit-total-mcp\\servidor.py"],
+      "env": {
+        "PROFIT_EXPORT_DIR": "C:\\profit_trades",
+        "PROFIT_CODIGO_DIR": "C:\\caminho\\para\\minhas_estrategias"
+      }
+    }
+  }
+}
