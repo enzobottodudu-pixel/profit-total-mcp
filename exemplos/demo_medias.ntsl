@@ -1,0 +1,23 @@
+// DEMO: cruzamento de medias
+// (exemplo, nao e recomendacao)
+input
+  Curta(9);
+  Longa(21);
+var
+  mc, ml: Float;
+begin
+  mc := Media(Curta, Close);
+  ml := Media(Longa, Close);
+  if (mc > ml) and
+     (mc[1] <= ml[1]) and
+     (not HasPosition) then
+  begin
+    BuyAtMarket;
+    ConsoleLog("compra " + Close);
+  end;
+  if (mc < ml) and IsBought then
+  begin
+    SellToCoverAtMarket;
+    ConsoleLog("venda " + Close);
+  end;
+end;

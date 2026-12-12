@@ -22,6 +22,16 @@ Windows **em segundo plano**: ler e colar código NTSL no Editor de Estratégias
 Tudo acontece por mensagens do Windows enviadas direto aos controles do Profit. O mouse não se mexe, nada é digitado
 no seu teclado e o Profit não vem para a frente. Você continua usando o PC enquanto o Claude trabalha.
 
+<p align="center">
+  <img src="docs/backtest.gif" alt="O Claude cola uma estratégia de exemplo no Editor de Estratégias, roda o backtest e lê o console; à direita, quadros reais do editor capturados em segundo plano" width="100%">
+</p>
+<p align="center"><sub>
+  Captura real: <code>profit_codigo_colar</code> e <code>profit_executar</code> chamados pelo protocolo MCP, com o editor
+  fotografado por <code>PrintWindow</code> enquanto ficava escondido atrás dos gráficos. As esperas aparecem aceleradas.
+  A estratégia é <a href="exemplos/demo_medias.ntsl"><code>exemplos/demo_medias.ntsl</code></a>, só um exemplo didático:
+  sem custos, sem slippage e sem recomendação.
+</sub></p>
+
 ## Sumário
 
 - [Como funciona](#como-funciona)
